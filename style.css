@@ -1,0 +1,275 @@
+body{
+  height:100%;
+  margin: 0;
+  font-family: Roboto;
+}
+
+.page{
+  display:flex;
+  min-height:100vh;
+  margin: 0;
+
+}
+
+.sidebar{
+  flex: 0 0 240px; 
+  position:fixed;
+  background-color: #1F2937;
+  width:200px;
+  color:white;
+  flex-shrink: 0;
+  min-height: 100vh;
+}
+.maincontent{
+  margin-left: 200px; 
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  display: flex;
+  flex-direction: column;
+  flex:1;
+}
+
+.icon{
+  padding: 20px 20px 20px 25px;
+}
+.icon:hover{
+  background-color: rgb(15, 77, 131);
+  cursor:pointer;
+}
+
+.admin{
+  padding:20px 20px 20px 25px;
+}
+
+.icon i{
+  margin-right: 12px;
+}
+nav{
+  display:flex;
+  align-items: center;
+}
+.searchbox{
+  padding-left: 20px;
+  margin-left: 20px;
+  height:30px;
+  margin-top:10px;
+  padding-right:70px;
+  border:1px solid grey;
+  outline:none;
+  border-right: none;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1)
+}
+
+.search{
+  width:30px;
+}
+
+.searchbutton{
+  height:33px;
+  margin-top:10px;
+  padding-bottom:2;
+  margin-bottom: 0;
+  border:1px solid grey;
+  background:white;
+  cursor:pointer;
+}
+
+.topbar{
+  flex-shrink: 20px;
+  height:60px;
+  background-color:white;
+
+}
+
+.maincontent{
+  background-color:#f3f4f6;
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+}
+
+.gridbox{
+  background-color: white;
+  margin:10px;
+  padding:12px;
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  align-items: center;      
+  justify-content: center; 
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.box{
+  display: flex;
+  gap:10px;
+  align-items: center;
+}
+
+.box p{
+  margin:0;
+  font-size: 14px;
+  color:#555;
+  margin-right: 5px;
+}
+
+.box i{
+  color:#1c5cb6;
+  font-size:18px;
+   background: #e6efff;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.gridbox h2{
+  margin:0;
+  font-size: 28px;
+  font-weight: 600px;
+}
+
+.row2{
+  display:flex;
+}
+
+.graph{
+  margin-right:10px;
+}
+
+.graph img{
+  margin-left: 10px;
+  width:900px;
+  height:500px;
+
+}
+
+.side{
+  flex:1;
+  background-color: white;
+
+}
+
+.text{
+  display:flex;
+  padding:8px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.08);
+}
+
+.text1{
+  width:260px;
+}
+.text2{
+  flex:1;
+}
+
+.heading{
+  margin-left: 20px;
+  padding-top:5px;
+  padding-bottom: 5px;
+
+}
+
+.row3{
+  display:flex;
+  margin-top: 10px;
+  gap:20px;
+  margin-left:20px;
+  margin-right:20px
+}
+
+.boxes{
+  flex:1;
+  background-color: white;
+}
+
+.bar1{
+  display: flex;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.08);
+}
+
+.box1{
+  width:280px;
+  padding-left:20px;
+}
+
+.box12{
+  font-weight: bold;
+  font-size:30px;
+}
+
+.box2{
+  flex:1
+}
+
+.bar2{
+  display:flex;
+  align-items: center;
+  padding:15px 20px;
+  gap:16px;
+}
+
+.image{
+  width:240px;
+
+}
+
+.image img{
+  width:100%;
+  height:60px;
+  object-fit: cover;
+}
+
+.word{
+  flex:1;
+}
+
+.percentage1{
+  color:blue;
+}
+.percentage2{
+  color:green;
+}
+.percentage3{
+  color:red;
+}
+
+.explore{
+  width:20px;
+}
+.full{
+  display:flex;
+  background-color: white;
+}
+.topbar{
+  width: 1000px;
+}
+.right{
+  display: flex;
+  margin-top:10px;
+  flex:1;
+  align-items: center;
+  gap:18px;
+  
+}
+.iconbox{
+  display: flex;
+  width:32px;
+  height:32px;
+  background-color:white;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.iconbox i{
+  font-size: 18px;
+  color:rgb(51, 50, 50);
+  
+}
+.iconbox:hover{
+  background-color: #f1f3f9;
+
+}
